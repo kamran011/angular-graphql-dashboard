@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    @apply h-full antialiased text-slate-900 bg-slate-50;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-slate-200 shadow-xl rounded-2xl;
+  }
+
+  .glass-sidebar {
+    @apply bg-slate-900/90 backdrop-blur-lg border-r border-slate-700/50;
+  }
+}
